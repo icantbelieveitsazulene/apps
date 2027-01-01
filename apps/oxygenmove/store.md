@@ -1,3 +1,7 @@
+Category: Productivity & Utilities
+Companion: Companion Needed
+Companion link: https://github.com/icantbelieveitsazulene/oxygenmove-pc
+
 Turn your **CMF Watch 3 Pro** into a wireless gyroscope air mouse for your Windows PC over BLE.
 
 ## Features
@@ -10,6 +14,7 @@ Turn your **CMF Watch 3 Pro** into a wireless gyroscope air mouse for your Windo
 
 ## Requirements
 
+- CMF Watch 3 Pro as it utilizes the gyroscope
 - The [patched firmware](/firmware) and the [App Loader](/firmware) on a **CMF Watch 3 Pro** (requires a gyroscope).
 - **Windows PC receiver (`oxygenmove_pc.py`):** Download and setup instructions are in the standalone receiver repository:
   - Repository: <https://github.com/icantbelieveitsazulene/oxygenmove-pc>
